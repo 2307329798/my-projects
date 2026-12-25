@@ -1,0 +1,61 @@
+{
+  "accuracy": 0.8412213740458016,
+  "precision": 0.8616600790513834,
+  "recall": 0.759581881533101,
+  "f1": 0.8074074074074075,
+  "confusion_matrix": [
+    [
+      333,
+      35
+    ],
+    [
+      69,
+      218
+    ]
+  ],
+  "train_size": 2656,
+  "test_size": 655,
+  "train_counts": {
+    "0": 1477,
+    "1": 1179
+  },
+  "test_counts": {
+    "0": 368,
+    "1": 287
+  },
+  "random_seed": 42,
+  "similarity_threshold": 0.8,
+  "group_count": 2902,
+  "non_singleton_groups": 194,
+  "tfidf": {
+    "max_features": 10000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95
+  },
+  "linear_svc": {
+    "C": 1.0,
+    "dual": "auto",
+    "random_state": 42,
+    "max_iter": 5000
+  },
+  "vocabulary_size": 10000,
+  "data_summary": {
+    "raw_counts": {
+      "0": 1849,
+      "1": 1538
+    },
+    "raw_null_text": 0,
+    "raw_repeated_text": 58,
+    "empty_removed": 0,
+    "conflicts_removed": 0,
+    "duplicates_removed": 76,
+    "clean_counts": {
+      "0": 1845,
+      "1": 1466
+    }
+  }
+}

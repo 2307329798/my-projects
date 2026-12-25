@@ -1,0 +1,30 @@
+[data-testid="stHeader"] { background: #f6f8fbf5; }
+[data-testid="stAppDeployButton"] { display: none; }
+[data-testid="stMainBlockContainer"] { max-width: 1360px; padding-top: 3rem; padding-bottom: 2.5rem; }
+[data-testid="stSidebar"] { background: #edf2f8; border-right: 1px solid #d8e1ed; }
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    width: 100%;
+    border-radius: 6px;
+    padding: .5rem .65rem;
+}
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) {
+    background: #dce9fb;
+    box-shadow: inset 3px 0 #2c64b8;
+}
+.brand { margin: .2rem 0 1.35rem; padding-bottom: .9rem; border-bottom: 1px solid #d8e1ed; }
+.brand strong { display: block; color: #18283f; font-size: 1.12rem; }
+.brand small { display: block; color: #52657f; margin-top: .24rem; }
+[data-testid="stVerticalBlock"]:has(> div > [data-testid="stMetric"]) { min-width: 0; }
+[data-testid="stMetric"] { padding: .4rem .3rem; }
+[data-testid="stMetricValue"] { color: #254c85; font-variant-numeric: tabular-nums; }
+[data-testid="stMetricValue"] > div { font-size: clamp(1.02rem, 1.85vw, 1.85rem); }
+[data-testid="stMetricLabel"] { color: #52657f; }
+[data-testid="stVerticalBlock"][style*="border"],
+[data-testid="stVerticalBlockBorderWrapper"] { background-color: #fff; }
+[data-testid="stTabs"] [role="tab"] { padding-inline: .75rem; }
+[data-testid="stButton"] button, [data-testid="stDownloadButton"] button { border-radius: 7px; }
+[data-testid="stTextArea"] textarea { background: #fff; }
+@media (max-width: 700px) {
+    [data-testid="stMainBlockContainer"] { padding: 2.65rem .95rem 2rem; }
+    [data-testid="stTabs"] [role="tab"] { padding-inline: .35rem; }
+}
