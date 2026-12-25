@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 原始数据集（228MB，可按 README 从 THUNLP 仓库重新下载）
+dataset/
+
+# 运行期产生的本地历史记录（可能包含个人输入文本）
+data/history.sqlite3
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 交付快照压缩包（内容与仓库文件重复）
+rumor_detection_review.zip
+
+# 密钥
+.streamlit/secrets.toml

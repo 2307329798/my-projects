@@ -1,0 +1,94 @@
+{
+  "models": [
+    {
+      "key": "naive_bayes",
+      "model": "MultinomialNB",
+      "accuracy": 0.7648854961832061,
+      "precision": 0.965034965034965,
+      "recall": 0.4808362369337979,
+      "f1": 0.641860465116279,
+      "roc_auc": 0.9030733979700044,
+      "pr_auc": 0.8939695094156044,
+      "confusion_matrix": [
+        [
+          363,
+          5
+        ],
+        [
+          149,
+          138
+        ]
+      ],
+      "train_seconds": 1.5969435820006765,
+      "predict_seconds": 0.23428430599960848,
+      "model_bytes": 321715
+    },
+    {
+      "key": "logistic_regression",
+      "model": "LogisticRegression",
+      "accuracy": 0.8244274809160306,
+      "precision": 0.8675213675213675,
+      "recall": 0.7073170731707317,
+      "f1": 0.7792706333973128,
+      "roc_auc": 0.8974397818512347,
+      "pr_auc": 0.8872398387404332,
+      "confusion_matrix": [
+        [
+          337,
+          31
+        ],
+        [
+          84,
+          203
+        ]
+      ],
+      "train_seconds": 1.1358606269986922,
+      "predict_seconds": 0.2556028380004136,
+      "model_bytes": 174229
+    },
+    {
+      "key": "linear_svc",
+      "model": "LinearSVC",
+      "accuracy": 0.8412213740458016,
+      "precision": 0.8616600790513834,
+      "recall": 0.759581881533101,
+      "f1": 0.8074074074074075,
+      "roc_auc": 0.9066429328889563,
+      "pr_auc": 0.9035391551935661,
+      "confusion_matrix": [
+        [
+          333,
+          35
+        ],
+        [
+          69,
+          218
+        ]
+      ],
+      "train_seconds": 1.1355690920008783,
+      "predict_seconds": 0.22922906799976772,
+      "model_bytes": 173961
+    }
+  ],
+  "best_model": "linear_svc",
+  "train_size": 2656,
+  "test_size": 655,
+  "seed": 42,
+  "similarity_threshold": 0.8,
+  "data_summary": {
+    "raw_counts": {
+      "0": 1849,
+      "1": 1538
+    },
+    "raw_null_text": 0,
+    "raw_repeated_text": 58,
+    "empty_removed": 0,
+    "conflicts_removed": 0,
+    "duplicates_removed": 76,
+    "clean_counts": {
+      "0": 1845,
+      "1": 1466
+    }
+  },
+  "pr_auc_method": "trapezoidal area under the precision-recall curve"
+}
